@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: url("../assets/images/bg.jpg") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Dark overlay */
+.bg-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(6px);
+    z-index: 1;
+}
+
+/* Glass Card */
+.glass-card {
+    position: relative;
+    z-index: 2;
+    padding: 60px 80px;
+    text-align: center;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+    animation: float 4s ease-in-out infinite;
+    color: white;
+}
+
+/* Floating animation */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0px); }
+}
+
+.title {
+    font-size: 58px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 40px;
+    opacity: 0.8;
+}
+body {
+    transition: opacity 0.4s ease;
+}
+.primary-btn {
+    padding: 15px 45px;
+    font-size: 18px;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    background: linear-gradient(90deg, #ff512f, #dd2476);
+    color: white;
+    transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 15px 35px rgba(255, 0, 100, 0.4);
+}
+/* Level Page Layout */
+.level-container {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+}
+
+.level-title {
+    font-size: 50px;
+    margin-bottom: 60px;
+    letter-spacing: 2px;
+}
+
+/* Cards Layout */
+.level-cards {
+    display: flex;
+    gap: 40px;
+}
+
+/* Individual Card */
+.level-card {
+    width: 220px;
+    height: 260px;
+    border-radius: 25px;
+    padding: 40px 20px;
+    cursor: pointer;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    transition: 0.4s ease;
+}
+
+.level-card h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.level-card p {
+    font-size: 20px;
+    opacity: 0.8;
+}
+
+/* Hover Effect */
+.level-card:hover {
+    transform: translateY(-15px) scale(1.05);
+}
+
+/* Color Accents */
+.easy { border-top: 4px solid #00c853; }
+.medium { border-top: 4px solid #ffab00; }
+.hard { border-top: 4px solid #d50000; }
+.quiz-container {
+    position: relative;
+    z-index: 2;
+    width: 700px;
+}
+
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.question-card {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(20px);
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    transition: 0.4s ease;
+}
+
+.question-image {
+    width: 100%;
+    max-height: 250px;
+    object-fit: contain;
+    margin: 20px 0;
+    display: none;
+}
+
+.options-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.option-btn {
+    padding: 15px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    transition: 0.3s ease;
+}
+
+.option-btn:hover {
+    background: rgba(255,255,255,0.25);
+}
+
+.selected {
+    background: linear-gradient(90deg,#ff512f,#dd2476);
+}
+.result-card {
+    position: relative;
+    z-index: 2;
+    padding: 60px;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(20px);
+    text-align: center;
+    color: white;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+}
+
+.score-circle {
+    width: 180px;
+    height: 180px;
+    margin: 30px auto;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: conic-gradient(#ff512f 0%, #dd2476 0%);
+    font-size: 28px;
+    font-weight: bold;
+}
+.locked {
+    opacity: 0.5;
+    pointer-events: none;
+    position: relative;
+}
+
+.lock-text {
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #ff4d4d;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+<div class="bg-overlay"></div>
+
+<div class="quiz-container">
+
+    <div class="quiz-header">
+        <h2 id="level-name"></h2>
+        <span id="question-number"></span>
+    </div>
+
+    <div class="question-card" id="question-card">
+
+        <h3 id="question-text"></h3>
+
+        <img id="question-image" class="question-image" />
+
+        <div id="options-container" class="options-container"></div>
+
+        <button class="primary-btn" id="next-btn">Next</button>
+
+    </div>
+
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/quiz.js"></script>
+
+</body>
+</html>

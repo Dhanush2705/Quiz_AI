@@ -1,0 +1,13 @@
+.slide-out {
+    opacity: 0;
+    transform: translateX(-50px);
+}
+
+.slide-in {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.question-card {
+    transition: all 0.4s ease;
+}
